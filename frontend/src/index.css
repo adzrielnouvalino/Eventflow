@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Ensure html5-qrcode video stream renders at full size without collapsing */
+#qr-reader {
+  width: 100%;
+  min-height: 300px;
+}
+
+#qr-reader video {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 300px;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  #qr-reader,
+  #qr-reader video {
+    min-height: 320px;
+  }
+}

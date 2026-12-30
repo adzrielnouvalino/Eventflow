@@ -1,0 +1,23 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Uploaded Runtime Files (pertahankan direktori via .gitkeep)
+backend/uploads/banners/*
+!backend/uploads/banners/.gitkeep
+backend/uploads/avatars/*
+!backend/uploads/avatars/.gitkeep
+backend/uploads/proofs/*
+!backend/uploads/proofs/.gitkeep

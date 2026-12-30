@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+
+# File upload runtime (pertahankan folder via .gitkeep)
+uploads/banners/*
+!uploads/banners/.gitkeep
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+uploads/proofs/*
+!uploads/proofs/.gitkeep
